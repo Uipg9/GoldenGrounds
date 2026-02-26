@@ -1,0 +1,28 @@
+{
+    "schemaVersion": 1,
+    "id": "goldengrounds",
+    "version": "${version}",
+    "name": "Golden Grounds",
+    "description": "A comprehensive farming, mining, and trading economy mod. Grow crops, mine ores, trade with villagers — all from a sleek procedural UI powered by PocketUICore.",
+    "authors": ["Uipg9"],
+    "contact": {
+        "homepage": "https://github.com/Uipg9",
+        "sources": "https://github.com/Uipg9/GoldenGrounds"
+    },
+    "license": "MIT",
+    "icon": "assets/goldengrounds/icon.png",
+    "environment": "client",
+    "entrypoints": {
+        "client": ["com.goldengrounds.GoldenGroundsClient"]
+    },
+    "depends": {
+        "fabricloader": ">=0.18.0",
+        "minecraft": ">=1.21.11",
+        "java": ">=21",
+        "fabric-api": "*",
+        "pocketuicore": ">=1.5.0"
+    },
+    "suggests": {
+        "controlify": "*"
+    }
+}

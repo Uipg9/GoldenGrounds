@@ -1,0 +1,21 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.launch
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Minecraft / Fabric / Loom
+run/
+*.log
+remappedSrc/
